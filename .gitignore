@@ -1,0 +1,32 @@
+
+# Generated STM32 builds
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Eclipse workspace metadata
+.metadata/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.p12
+*.pfx
