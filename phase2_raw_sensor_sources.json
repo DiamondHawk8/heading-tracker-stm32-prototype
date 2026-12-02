@@ -1,0 +1,53 @@
+{
+  "cube_l4_version": "1.18.2",
+  "files": [
+    {
+      "file": "Core/Src/st_bsp/STM32L476G-Discovery/stm32l476g_discovery.c",
+      "sha256": "8b9e35a90cab8a73239d93ee8b620f9e478ab3e6d194789c4c452bdad6e4da19"
+    },
+    {
+      "file": "Core/Src/st_bsp/STM32L476G-Discovery/stm32l476g_discovery.h",
+      "sha256": "4e01ff4f21a5f0034a732208b43ba4779a28bab59f5b92d149a22c0f83b248e0"
+    },
+    {
+      "file": "Core/Src/st_bsp/Components/lsm303c/lsm303c.c",
+      "sha256": "3c6f3eeb6865a07ef42be094bb56a3583a2dbfcf130e32b3e370150d955a6cff"
+    },
+    {
+      "file": "Core/Src/st_bsp/Components/lsm303c/lsm303c.h",
+      "sha256": "5dc3e69c927db2e0972fabb25a6ce43ce860e8fa4d98e7770fba03b6f06e2182"
+    },
+    {
+      "file": "Core/Src/st_bsp/Components/Common/accelero.h",
+      "sha256": "600e1f2e20c2c65fb0aa0dcd06d03a800afa914d9cedc64094c9bce8d096736d"
+    },
+    {
+      "file": "Core/Src/st_bsp/Components/Common/magneto.h",
+      "sha256": "b90420d067cbf1e04256ac354f29bbf93329bfd58031dd1c9a4feedb70f77e9f"
+    },
+    {
+      "file": "Core/Src/st_bsp/STM32L476G-Discovery/LICENSE.txt",
+      "sha256": "c8d9afdd5dd9911e3836e1c312308246e979a26cdfeca3d8142d504d2250717f"
+    },
+    {
+      "file": "Core/Src/st_bsp/STM32L476G-Discovery/License.txt",
+      "sha256": "c8d9afdd5dd9911e3836e1c312308246e979a26cdfeca3d8142d504d2250717f"
+    },
+    {
+      "file": "Core/Inc/heading_sensor.h",
+      "sha256": "c753d6f408e9ee46dac0ef36561173e7328df8f9085bf7b7d038161bbd2f980b"
+    },
+    {
+      "file": "Core/Inc/raw_sensor_app.h",
+      "sha256": "1abdaa040d7c15941eb7cabe580599a94fc8e436c4b0d3a8bc432cebdcef07f0"
+    },
+    {
+      "file": "Core/Src/heading_sensor.c",
+      "sha256": "dd484d6308505c36bacb46f249a05be8ed550af16769499a9a7819c0577493e9"
+    },
+    {
+      "file": "Core/Src/raw_sensor_app.c",
+      "sha256": "5f3d2c0c4dfe269075f4c124f30e02a767560829fdedf56009cf28660f575292"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "calibration_status": "fitted_unvalidated",
+  "cube_l4_package": "STM32Cube FW_L4 V1.18.2",
+  "cubemx_version": "6.19.0",
+  "files": [
+    {
+      "path": "Core/Inc/heading_app.h",
+      "sha256": "d4681844ad13e9277009c02157b8f08b6302711ebc7deb6754decf1c96d8d7c1"
+    },
+    {
+      "path": "Core/Inc/heading_board_calibration.h",
+      "sha256": "56c95e81b41ee3940e31141b08cc8b9f13a44c3462e410eb22cf66924490c9be"
+    },
+    {
+      "path": "Core/Inc/heading_demo_config.h",
+      "sha256": "6fa2e78be1f6886548bb1ba2af96e3659e95f2a9ac973c0e69c5f6240facec80"
+    },
+    {
+      "path": "Core/Inc/heading_math.h",
+      "sha256": "1fc0b1a3b63bb6c642dae7ccf6789076040a2288f5b6158eb7ecfd4ff51af614"
+    },
+    {
+      "path": "Core/Src/heading_app.c",
+      "sha256": "a4187012aaf5bfaeda5a77f35b301c7e6b7828be002a847230d59fcd485aafd1"
+    },
+    {
+      "path": "Core/Src/heading_math.c",
+      "sha256": "bb5d9f10d61c82f28ee177d462f728c687bad0776745d3824f2d225c3e3421ae"
+    }
+  ]
+}
